@@ -98,6 +98,15 @@ The Tableau dashboard includes two analytical views:
 - Data storytelling
 - Strategic decision support
 
+
+## Project Deliverables
+
+| Deliverable | Description |
+|---|---|
+| [Complete Case Study](Muhammad_Abdullah_Khan_Cyclistic_Capstone_2025.pdf) | Detailed 16-page analytical report |
+| [Executive Summary](Muhammad_Abdullah_Khan_Executive_Summary.pdf) | Key business insights and recommendations |
+| [Interactive Dashboard](https://public.tableau.com/views/CyclisticBike-ShareAnalysis2025_17977813101140/Cyclistic2025ExecutiveOverview) | Tableau Public dashboard |
+
 ## Limitations
 
 The dataset contains anonymized trip records without individual customer identifiers, purchase histories or financial information. The findings describe riding behavior but cannot establish individual membership conversion or campaign profitability.
